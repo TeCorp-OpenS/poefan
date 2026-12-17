@@ -1,0 +1,457 @@
+/* ==========================================================================
+   POEfan — mini-game "Dodge the Slam"
+   ========================================================================== */
+
+.game-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(900px 460px at 50% 0%, rgba(201, 164, 92, 0.09), transparent 66%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.24), rgba(0, 0, 0, 0.05));
+  border-block: 1px solid var(--line-soft);
+}
+
+.game-section__record {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--gold);
+}
+
+.game-section__record div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.game-section__record span {
+  color: var(--dim);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.game-section__record strong {
+  color: var(--gold-bright);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+
+.game-shell {
+  overflow: hidden;
+  background: #0d0b09;
+  box-shadow: var(--shadow-glow);
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.game-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding: 0.8rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(0, 0, 0, 0.2));
+}
+
+.game-hud__group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.game-hearts {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--gold);
+}
+
+.game-heart {
+  color: rgba(236, 228, 211, 0.18);
+  transition: color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+
+.game-heart--full {
+  color: #f0805a;
+  filter: drop-shadow(0 0 6px rgba(240, 128, 90, 0.45));
+}
+
+.game-wave,
+.game-timer {
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.game-timer {
+  font-variant-numeric: tabular-nums;
+  color: var(--dim);
+}
+
+.game-hud__group--scores {
+  gap: 1.4rem;
+}
+
+.game-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.15;
+}
+
+.game-stat span {
+  color: var(--dim);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.game-stat strong {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.game-stat--best strong {
+  color: var(--gold-bright);
+}
+
+.game-canvas-wrap {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  background: #070605;
+  overflow: hidden;
+}
+
+.game-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+  outline: none;
+}
+
+.game-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background:
+    radial-gradient(ellipse at center, rgba(12, 10, 8, 0.78), rgba(6, 5, 4, 0.92)),
+    rgba(6, 5, 4, 0.6);
+  backdrop-filter: blur(3px);
+  text-align: center;
+  animation: overlay-in 0.24s var(--ease);
+}
+
+.game-overlay--soft {
+  background:
+    radial-gradient(ellipse at center, rgba(12, 10, 8, 0.7), rgba(6, 5, 4, 0.88));
+}
+
+.game-overlay--over {
+  background:
+    radial-gradient(ellipse at center, rgba(30, 12, 8, 0.72), rgba(6, 5, 4, 0.93));
+}
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.game-overlay__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  max-width: 540px;
+}
+
+.game-overlay__content .eyebrow {
+  margin-bottom: 0.1rem;
+}
+
+.game-overlay__content h3 {
+  font-size: clamp(1.35rem, 3.1vw, 2rem);
+  color: var(--gold-bright);
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.6);
+}
+
+.game-overlay__content p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.game-overlay__content .btn {
+  margin-top: 0.55rem;
+}
+
+.game-overlay__record {
+  border-color: rgba(127, 227, 212, 0.45);
+  background: rgba(99, 189, 178, 0.16);
+  color: #a4ece2;
+  font-size: 0.72rem;
+}
+
+.game-over-stats {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 0.35rem;
+  padding: 0.7rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.game-over-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.game-over-stats span {
+  color: var(--dim);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.game-over-stats strong {
+  color: var(--gold-bright);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.game-overlay__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-top: 0.4rem;
+}
+
+.game-overlay__actions .btn {
+  margin-top: 0;
+}
+
+.game-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding: 0.8rem 1.1rem;
+  border-top: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(0, 0, 0, 0.24));
+}
+
+.game-controls__hints {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.game-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--dim);
+  font-size: 0.74rem;
+  white-space: nowrap;
+}
+
+.game-hint > svg {
+  color: var(--gold);
+}
+
+.game-keys {
+  display: inline-flex;
+  gap: 0.18rem;
+}
+
+.game-hint kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 0.3rem;
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.game-controls__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.game-footer-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.7rem 1.1rem;
+  border-top: 1px solid var(--line-soft);
+  background: rgba(0, 0, 0, 0.28);
+  color: var(--dim);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.game-footer-note svg {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  color: var(--gold-deep);
+}
+
+/* ------------------------------ Tela cheia -------------------------------- */
+
+.game-shell:fullscreen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  padding: 0.85rem clamp(1rem, 4vw, 3rem);
+  border: 0;
+  border-radius: 0;
+  background: #080706;
+  overflow: auto;
+}
+
+.game-shell:fullscreen .game-hud,
+.game-shell:fullscreen .game-controls,
+.game-shell:fullscreen .game-footer-note,
+.game-shell:fullscreen .game-canvas-wrap {
+  width: min(100%, 1180px);
+  margin-inline: auto;
+}
+
+.game-shell:fullscreen .game-canvas-wrap {
+  width: min(100%, calc((100vh - 250px) * 1.6));
+  min-width: min(100%, 480px);
+  flex-shrink: 0;
+}
+
+.game-shell:fullscreen .game-hud {
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+}
+
+.game-shell:fullscreen .game-controls {
+  border: 1px solid var(--line);
+  border-top: 0;
+}
+
+.game-shell:fullscreen .game-footer-note {
+  border: 1px solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+}
+
+/* ------------------------------ Responsivo -------------------------------- */
+
+@media (max-width: 720px) {
+  .game-hud {
+    padding: 0.7rem 0.8rem;
+  }
+
+  .game-hud__group {
+    gap: 0.6rem;
+  }
+
+  .game-hud__group--scores {
+    gap: 1rem;
+  }
+
+  .game-stat strong {
+    font-size: 1.08rem;
+  }
+
+  .game-overlay {
+    padding: 0.9rem;
+  }
+
+  .game-overlay__content {
+    gap: 0.45rem;
+  }
+
+  .game-overlay__content p {
+    display: none;
+  }
+
+  .game-over-stats {
+    gap: 0.9rem;
+    padding: 0.5rem 0.8rem;
+  }
+
+  .game-controls {
+    padding: 0.7rem 0.8rem;
+  }
+
+  .game-controls__hints {
+    gap: 0.35rem 0.75rem;
+  }
+
+  .game-controls__buttons {
+    width: 100%;
+  }
+
+  .game-controls__buttons .btn {
+    flex: 1;
+  }
+
+  .game-section__record {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Em telas pequenas o foco é o toque: esconde a dica de teclado. */
+  .game-hint:first-child {
+    display: none;
+  }
+}
+
+@media (max-width: 440px) {
+  .game-canvas-wrap {
+    aspect-ratio: 4 / 3;
+  }
+}

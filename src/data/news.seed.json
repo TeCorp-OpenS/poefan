@@ -1,0 +1,393 @@
+[
+  {
+    "id": "poe1-3300f",
+    "slug": "patch-notes-3-30-0f",
+    "game": "poe1",
+    "type": "patch-notes",
+    "title": "Patch Notes - 3.30.0f",
+    "publishedAt": "2026-12-14T00:45:25.000Z",
+    "source": "poe-forum",
+    "url": "https://www.pathofexile.com/forum/view-thread/4027355",
+    "version": "3.30.0f",
+    "featured": true,
+    "summaryPt": "Pacote de correções da liga Covens of Umbra que mexe principalmente nos bônus de Destino e no rastreamento de desafios, além de ajustes na interface de troca e em diversas interações de itens e habilidades.",
+    "summaryEn": "Hotfix bundle for the Covens of Umbra league that mainly touches Destiny bonuses and challenge tracking, plus adjustments to the trade interface and various item and skill interactions.",
+    "highlightsPt": [
+      "Melhorias de Destino deixam de ficar ativas enquanto os chefes afetados estiverem imunes, e causam menos dano às criaturas dos jogadores.",
+      "Itens influenciados pelo Destino voltam a garantir um modificador influenciado; várias contagens de desafios da liga foram corrigidas.",
+      "O aviso de diferença de preço nas trocas agora mostra o valor divergente e impede a confirmação instantânea.",
+      "Correções para o Orbe Exaltado do Instigador, Ascendência Ngamahu, Sacrifício Vaal, bestas capturadas por Einhar e recompensas de mapas e Incursão."
+    ],
+    "highlightsEn": [
+      "Destiny enhancements no longer stay active while affected bosses are immune, and deal less damage to player minions.",
+      "Destiny-influenced items are once again guaranteed to have an influenced modifier; several league challenge counts have been fixed.",
+      "The trade price-difference warning now shows the divergent value and blocks instant confirmation.",
+      "Fixes for the Instigator's Exalted Orb, the Ngamahu Ascendancy, Vaal Sacrifice, beasts captured by Einhar, and map and Incursion rewards."
+    ]
+  },
+  {
+    "id": "poe1-3300e",
+    "slug": "patch-notes-3-30-0e",
+    "game": "poe1",
+    "type": "patch-notes",
+    "title": "Patch Notes - 3.30.0e",
+    "publishedAt": "2026-12-01T00:36:35.000Z",
+    "source": "poe-forum",
+    "url": "https://www.pathofexile.com/forum/view-thread/4021553",
+    "version": "3.30.0e",
+    "summaryPt": "Atualização de ajustes gerais e correções de bugs que altera a obtenção de mapas em cofres Vaal, o comportamento dos bônus de Destino contra chefes imunes, a interação com a Sacred Flora e diversos sistemas da liga e do endgame.",
+    "summaryEn": "General adjustments and bug fixes that change how maps are obtained from Vaal troves, how Destiny bonuses behave against immune bosses, the interaction with Sacred Flora, and various league and endgame systems.",
+    "highlightsPt": [
+      "Cofres Vaal em mapas agora cedem mapas corrompidos com tier compatível com o nível do mapa em que você está.",
+      "A maioria das melhorias de Destino deixa de ficar ativa durante a imunidade de chefes; interagir com a Sacred Flora pausa a Delirium Mist por 15 segundos.",
+      "Mapas de pesadelo passam a aceitar mais moedas de encantamento, e templos de Incursion totalmente aprimorados podem virar Crônicas de Atzoatl.",
+      "Correções em Incursion, Syndicate, Delve, recompensas e na interface de crafting do Bosque."
+    ],
+    "highlightsEn": [
+      "Vaal troves in maps now yield corrupted maps with a tier matching the level of the map you are in.",
+      "Most Destiny enhancements are no longer active during boss immunity; interacting with Sacred Flora pauses the Delirium Mist for 15 seconds.",
+      "Nightmare maps now accept more enchantment currencies, and fully upgraded Incursion temples can turn into Chronicles of Atzoatl.",
+      "Fixes for Incursion, Syndicate, Delve, rewards, and the Harvest crafting interface."
+    ]
+  },
+  {
+    "id": "poe1-3300d",
+    "slug": "patch-notes-3-30-0d",
+    "game": "poe1",
+    "type": "patch-notes",
+    "title": "Patch Notes - 3.30.0d",
+    "publishedAt": "2026-11-20T02:37:41.000Z",
+    "source": "poe-forum",
+    "url": "https://www.pathofexile.com/forum/view-thread/4017736",
+    "version": "3.30.0d",
+    "summaryPt": "Patch com mudanças na forma como a raridade influencia a qualidade das moedas dropadas, novos orbes, ajustes na liga Covens of Umbra e no endgame, além de correções de bugs.",
+    "summaryEn": "Patch that changes how rarity affects the quality of dropped currency, adds new orbs, adjusts the Covens of Umbra league and the endgame, and includes bug fixes.",
+    "highlightsPt": [
+      "Raridade acima de certo limite agora continua aumentando a qualidade média das moedas dropadas; orbes exaltados, reais e de aumento corrompidos entram na lista de drop universal.",
+      "Novos orbes: Orbe Exaltado do Instigador (remove um sufixo aleatório e adiciona um modificador de mapa raro) e Orbe Exaltado Primordial (revela um Orbe Exaltado Exótico aleatório ao clicar com o botão direito).",
+      "Recompensas de Covens que garantem Orbe Divino ou Orbe de Anulação agora exigem duas cópias, em vez de três; contador de Destinos disponíveis na área foi adicionado.",
+      "No endgame, exilados renegados de Infestation ficaram mais lentos e menos letais, e novos modificadores de Thread de Abismo e Incursão foram adicionados."
+    ],
+    "highlightsEn": [
+      "Rarity above a certain threshold now keeps increasing the average quality of dropped currency; corrupted Exalted, Regal and Augment Orbs join the global drop pool.",
+      "New orbs: Instigator's Exalted Orb (removes a random suffix and adds a rare map modifier) and Primordial Exalted Orb (reveals a random Exotic Exalted Orb when right-clicked).",
+      "Coven rewards that guarantee a Divine Orb or an Orb of Annulment now require two copies instead of three; a counter for available Destinies in the area has been added.",
+      "In the endgame, renegade exiles from Infestation are slower and less lethal, and new Abyss Thread and Incursion modifiers have been added."
+    ]
+  },
+  {
+    "id": "poe1-3300c",
+    "slug": "patch-notes-3-30-0c",
+    "game": "poe1",
+    "type": "patch-notes",
+    "title": "Patch Notes - 3.30.0c",
+    "publishedAt": "2026-11-19T02:37:30.000Z",
+    "source": "poe-forum",
+    "url": "https://www.pathofexile.com/forum/view-thread/4017178",
+    "version": "3.30.0c",
+    "summaryPt": "Grande atualização de balanceamento da 3.30 que reformula os bônus de Thread por quantidade aplicada, adiciona novas recompensas e modificadores em Covens of Umbra e ativa os covis do Archon of Corruption no Atlas.",
+    "summaryEn": "Major 3.30 balance update that reworks Thread bonuses by the number applied, adds new rewards and modifiers to Covens of Umbra, and activates the Archon of Corruption's Covens on the Atlas.",
+    "highlightsPt": [
+      "Threads agora concedem bônus específicos da liga ao atingir 3, 6 e 8 fios aplicados; usar mais Threads também garante mais modificadores e recebeu receita de vendedor.",
+      "Covis do Archon of Corruption foram ativados e podem surgir como Anomalias do Atlas ao concluir mapas de tier 16 com Voidstones encaixadas.",
+      "Novas recompensas excepcionais em mapas de tier alto ao invocar Destinos, incluindo moedas divinas extras, fragmento de espelho e Orbe de Fratura.",
+      "Novos keystones e modificadores de Thread no Atlas, além de ajustes em Abismo, Ritual, Ultimatum, Bestiary, Expedition e Harvest."
+    ],
+    "highlightsEn": [
+      "Threads now grant league-specific bonuses at 3, 6 and 8 applied threads; using more Threads also guarantees more modifiers and has received a vendor recipe.",
+      "The Archon of Corruption's Covens have been activated and can appear as Atlas Anomalies after completing tier 16 maps with Voidstones socketed.",
+      "New exceptional rewards in high-tier maps when invoking Destinies, including extra Divine Orbs, a Mirror shard and a Fracturing Orb.",
+      "New keystones and Thread modifiers on the Atlas, plus adjustments to Abyss, Ritual, Ultimatum, Bestiary, Expedition and Harvest."
+    ]
+  },
+  {
+    "id": "poe1-3300b",
+    "slug": "patch-notes-3-30-0b",
+    "game": "poe1",
+    "type": "patch-notes",
+    "title": "Patch Notes - 3.30.0b",
+    "publishedAt": "2026-11-17T00:22:25.000Z",
+    "source": "poe-forum",
+    "url": "https://www.pathofexile.com/forum/view-thread/4016009",
+    "version": "3.30.0b",
+    "summaryPt": "Primeiro patch de ajustes da liga Covens of Umbra, com mudanças em altares, na interação com Gwennen e correções de bugs em encontros, portais e interface.",
+    "summaryEn": "First adjustment patch for the Covens of Umbra league, with changes to altars, the interaction with Gwennen and bug fixes for encounters, portals and the interface.",
+    "highlightsPt": [
+      "Altares da Cupidez não concedem mais 20% de aumento de dano recebido pelo jogador.",
+      "Gwennen agora avisa que o item não é devolvido até você tentar a sorte, e bloqueia a aposta quando você não tem moedas suficientes para ter chance.",
+      "Correções em efeitos sonoros do Homem de Vime, exibição de modificadores de monstros abissais e portais de chefes de Reino.",
+      "Correção no compartilhamento de itens no chat e na descrição do desafio de chefes únicos."
+    ],
+    "highlightsEn": [
+      "Altars of Greed no longer grant 20% increased damage taken by the player.",
+      "Gwennen now warns that the item is not returned until you try your luck, and blocks the gamble when you don't have enough currency to have a chance.",
+      "Fixes for the Wicker Man's sound effects, the display of Abyssal monster modifiers and Realm boss portals.",
+      "Fixes for sharing items in chat and for the unique boss challenge description."
+    ]
+  },
+  {
+    "id": "poe1-core-item-drops",
+    "slug": "melhorias-drop-itens-3-30",
+    "game": "poe1",
+    "type": "announcement",
+    "title": "Improvements to Core Item Drops",
+    "publishedAt": "2026-11-18T03:11:12.000Z",
+    "source": "poe-rss",
+    "url": "https://www.pathofexile.com/forum/view-thread/4016748",
+    "summaryPt": "A GGG reconhece que a nova geração de itens da 3.30 não saiu como planejado para moedas e detalha as mudanças que virão para fazer com que matar monstros mais fortes resulte em drops melhores.",
+    "summaryEn": "GGG acknowledges that 3.30's new item generation didn't work out as planned for currency, and details the upcoming changes to make killing stronger monsters result in better drops.",
+    "highlightsPt": [
+      "Na 3.30, a geração de itens foi reformulada para recompensar matar monstros mais difíceis.",
+      "Para moedas, o resultado ficou abaixo do esperado e será ajustado em patches futuros.",
+      "O post original traz o raciocínio completo da equipe."
+    ],
+    "highlightsEn": [
+      "In 3.30, item generation was reworked to reward killing harder monsters.",
+      "For currency, the result fell short of expectations and will be adjusted in future patches.",
+      "The original post walks through the team's full reasoning."
+    ],
+    "originalExcerpt": "In 3.30 we fundamentally changed how Items are generated in Path of Exile, with the goal of killing harder monsters resulting in better items. For currency specifically, this didn't go exactly to plan. Check out what we're changing:"
+  },
+  {
+    "id": "poe1-thread-difficulty",
+    "slug": "mudancas-dificuldade-thread-covens",
+    "game": "poe1",
+    "type": "announcement",
+    "title": "Thread Difficulty and League Mechanic Changes",
+    "publishedAt": "2026-11-17T06:42:49.000Z",
+    "source": "poe-rss",
+    "url": "https://www.pathofexile.com/forum/view-thread/4016267",
+    "summaryPt": "A dificuldade dos Threads vai cair e as recompensas das mecânicas da liga vão subir. A GGG reúne as mudanças que chegam a Covens of Umbra em um patch ainda nesta semana, com base no feedback dos jogadores.",
+    "summaryEn": "Thread difficulty is going down and league mechanic rewards are going up. GGG gathers the changes coming to Covens of Umbra in a patch later this week, based on player feedback.",
+    "highlightsPt": [
+      "Redução da dificuldade dos Threads nas áreas.",
+      "Aumento das recompensas das mecânicas de liga.",
+      "Mudanças detalhadas no post oficial e aplicadas em patch subsequente."
+    ],
+    "highlightsEn": [
+      "Reduced Thread difficulty in areas.",
+      "Increased rewards from league mechanics.",
+      "Detailed changes in the official post, applied in a subsequent patch."
+    ],
+    "originalExcerpt": "Thread difficulty is coming down, and league mechanic rewards are going up. Here's a full rundown of the changes we're making to Covens of Umbra based on your feedback, coming in a patch later this week."
+  },
+  {
+    "id": "poe1-working-on-endgame",
+    "slug": "what-were-working-on-endgame",
+    "game": "poe1",
+    "type": "announcement",
+    "title": "What We're Working On: Endgame",
+    "publishedAt": "2026-11-16T07:26:23.000Z",
+    "source": "poe-rss",
+    "url": "https://www.pathofexile.com/forum/view-thread/4015729",
+    "summaryPt": "A GGG comenta o que está por vir para o endgame e reconhece uma grande diferença na qualidade dos drops entre as mecânicas de liga com melhor e pior desempenho.",
+    "summaryEn": "GGG discusses what's next for the endgame and acknowledges a large gap in drop quality between the best- and worst-performing league mechanics.",
+    "highlightsPt": [
+      "A equipe reconhece lacunas nos drops entre as mecânicas de liga mais e menos recompensadoras.",
+      "O post faz parte de uma série de atualizações sobre o que está sendo trabalhado no endgame da 3.30.",
+      "Leia o texto completo no fórum oficial."
+    ],
+    "highlightsEn": [
+      "The team acknowledges gaps in drops between the most and least rewarding league mechanics.",
+      "The post is part of a series of updates on what's being worked on for the 3.30 endgame.",
+      "Read the full text on the official forum."
+    ],
+    "originalExcerpt": "Today we've posted about what we're working on, but obviously there's an elephant in the room that needs addressing. Currently from your feedback and our observations we're seeing big gaps in item drops between the highest and lowest performing league mechanics."
+  },
+  {
+    "id": "poe2-100",
+    "slug": "poe2-patch-notes-1-0-0",
+    "game": "poe2",
+    "type": "patch-notes",
+    "title": "Content Update 1.0.0 — Path of Exile 2: Full Release",
+    "publishedAt": "2026-12-08T01:14:23.000Z",
+    "source": "poe2-site",
+    "url": "https://pathofexile2.com/community/patch-notes",
+    "version": "1.0.0",
+    "featured": true,
+    "summaryPt": "O lançamento completo de Path of Exile 2 traz os Atos 5 e 6, as novas classes Duelist e Shadow (com quatro Ascendências), a liga Conquerors of Wraeclast, suporte a macOS e turco, além de uma enorme revisão de itens únicos, habilidades, interface e balanceamento.",
+    "summaryEn": "Path of Exile 2's full release brings Acts 5 and 6, the new Duelist and Shadow classes (with four Ascendancies), the Conquerors of Wraeclast league, macOS and Turkish support, and a massive overhaul of unique items, skills, interface and balance.",
+    "highlightsPt": [
+      "Campanha completa em seis atos, com 24 novas áreas, 18 chefes únicos e mais de 120 tipos de itens base.",
+      "Novas classes: Duelist (Knight e Master at Arms) e Shadow (Assassin e Infiltrator), com dezenas de habilidades novas.",
+      "Liga Conquerors of Wraeclast: recrute tropas, escolha uma facção, cerque castelos e delegue a progressão do Atlas a comandantes.",
+      "Qualidade de vida: recapitulação de morte, inspeção do inventário com o jogo pausado, nomes de itens em inglês, troca entre UI de mouse/controle e couch co-op com duas contas.",
+      "Centenas de itens únicos reformulados e ajustes em habilidades, passivas, mercado e correções de bugs."
+    ],
+    "highlightsEn": [
+      "A complete six-act campaign with 24 new areas, 18 unique bosses and more than 120 base item types.",
+      "New classes: Duelist (Knight and Master at Arms) and Shadow (Assassin and Infiltrator), with dozens of new skills.",
+      "Conquerors of Wraeclast league: recruit troops, choose a faction, besiege castles and delegate Atlas progression to commanders.",
+      "Quality of life: death recap, inventory inspection with the game paused, English item names, mouse/controller UI switching and couch co-op with two accounts.",
+      "Hundreds of unique items reworked, plus adjustments to skills, passives, the market and bug fixes."
+    ],
+    "originalExcerpt": "With the launch of Full Release, character creation for the Early Access Leagues has closed. All of your characters and items obtained in Early Access can still be accessed, but we highly encourage you to take part in the new Conquerors of Wraeclast or Standard Leagues. The full release update adds Acts 5 and 6, the final chapters in the Path of Exile 2 storyline."
+  },
+  {
+    "id": "poe2-958k",
+    "slug": "poe2-958-mil-jogadores",
+    "game": "poe2",
+    "type": "event",
+    "title": "958,000 Concurrent Players!",
+    "publishedAt": "2026-12-14T03:14:48.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056688756",
+    "summaryPt": "A GGG celebra o fim de semana de lançamento da 1.0: Path of Exile 2 alcançou 958 mil jogadores simultâneos em todas as plataformas e agradece aos exilados veteranos e aos novos jogadores.",
+    "summaryEn": "GGG celebrates the 1.0 launch weekend: Path of Exile 2 reached 958,000 concurrent players across all platforms, and the team thanks veteran and new exiles alike.",
+    "highlightsPt": [
+      "958 mil jogadores simultâneos no fim de semana de estreia da 1.0.",
+      "Recorde registrado por volta das 6h de 14 de dezembro, horário da Nova Zelândia.",
+      "A equipe segue monitorando o feedback e corrigindo problemas surgidos após o lançamento."
+    ],
+    "highlightsEn": [
+      "958,000 concurrent players during the 1.0 debut weekend.",
+      "Record registered around 6 a.m. on December 14, New Zealand time.",
+      "The team continues to monitor feedback and fix issues that emerged after launch."
+    ],
+    "originalExcerpt": "What an incredible launch weekend it has been! At 6am 14 December this morning here in New Zealand, we woke up to find that 958,000 players were playing Path of Exile 2 simultaneously across all platforms. That's nearly a million Exiles adventuring through Wraeclast at once!"
+  },
+  {
+    "id": "poe2-full-release",
+    "slug": "poe2-1-0-full-release",
+    "game": "poe2",
+    "type": "announcement",
+    "title": "Path of Exile 2 1.0 Full Release is Here!",
+    "publishedAt": "2026-12-13T03:26:58.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056688651",
+    "summaryPt": "Path of Exile 2 deixou o Early Access e já está disponível gratuitamente, com o desfecho da campanha, duas novas classes, quatro novas Ascendências, uma nova liga e melhorias em todo o jogo.",
+    "summaryEn": "Path of Exile 2 has left Early Access and is now available for free, with the conclusion of the campaign, two new classes, four new Ascendancies, a new league and improvements across the whole game.",
+    "highlightsPt": [
+      "Conclusão épica da campanha de Path of Exile 2.",
+      "Duas novas classes jogáveis e quatro novas Ascendências.",
+      "Nova liga Conquerors of Wraeclast e diversas melhorias de qualidade de vida.",
+      "Agora é free-to-play para todos."
+    ],
+    "highlightsEn": [
+      "Epic conclusion to the Path of Exile 2 campaign.",
+      "Two new playable classes and four new Ascendancies.",
+      "New Conquerors of Wraeclast league and several quality-of-life improvements.",
+      "Now free-to-play for everyone."
+    ],
+    "originalExcerpt": "Path of Exile 2 is now fully released! With the epic conclusion to the campaign, two new playable classes, four new Ascendancy Classes, an ambitious new league and a wealth of improvements across the game, there's never been a better time to venture into Wraeclast."
+  },
+  {
+    "id": "poe2-refer-a-friend",
+    "slug": "poe2-refer-a-friend",
+    "game": "poe2",
+    "type": "event",
+    "title": "Path of Exile 2 Refer a Friend",
+    "publishedAt": "2026-12-12T23:00:44.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056688573",
+    "summaryPt": "A campanha “Indique um Amigo” da 1.0 dá cosméticos exclusivos para quem convida e para quem é convidado. Basta que os amigos indicados alcancem o nível 10.",
+    "summaryEn": "The 1.0 Refer-a-Friend campaign gives exclusive cosmetics to both the recruiter and the recruited player. Referred friends only need to reach level 10.",
+    "highlightsPt": [
+      "Quem é indicado ganha o Descry Helmet Attachment.",
+      "Quem indica ganha a Twilight Order Cloak, que evolui quando 1, 3 e 5 amigos chegam ao nível 10.",
+      "Vale para personagens criados após 11 de dezembro (PST), em qualquer liga e plataforma."
+    ],
+    "highlightsEn": [
+      "Referred players get the Descry Helmet Attachment.",
+      "Recruiters get the Twilight Order Cloak, which evolves when 1, 3 and 5 friends reach level 10.",
+      "Valid for characters created after December 11 (PST), in any league and on any platform."
+    ],
+    "originalExcerpt": "Adventures are best shared with a friend, or more! To celebrate the Full Release of Path of Exile 2, we're introducing a new Refer-a-Friend campaign, where both you and your friends can earn exclusive cosmetic rewards simply by playing the game."
+  },
+  {
+    "id": "poe2-mystery-box",
+    "slug": "poe2-mystery-box-1-0",
+    "game": "poe2",
+    "type": "event",
+    "title": "Path of Exile 2 Full Release - Mystery Box",
+    "publishedAt": "2026-12-11T22:48:00.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056688561",
+    "summaryPt": "A Caixa Misteriosa de lançamento da 1.0 traz 60 microtransações inspiradas nas feras e nos horrores de Wraeclast. Cada caixa custa 50 pontos e garante um item de valor igual ou maior.",
+    "summaryEn": "The 1.0 launch Mystery Box features 60 microtransactions inspired by the beasts and horrors of Wraeclast. Each box costs 50 points and guarantees an item of equal or greater value.",
+    "highlightsPt": [
+      "60 microtransações temáticas inspiradas em Conquerors of Wraeclast.",
+      "50 pontos por caixa, com garantia de item de valor igual ou superior.",
+      "Não repete variações já abertas e é puramente cosmética."
+    ],
+    "highlightsEn": [
+      "60 themed microtransactions inspired by Conquerors of Wraeclast.",
+      "50 points per box, guaranteed to contain an item of equal or higher value.",
+      "Does not repeat variations already opened and is purely cosmetic."
+    ],
+    "originalExcerpt": "Unleash your inner primal with the Path of Exile 2: Conquerors of Wraeclast Mystery Box! Featuring a collection of 60 microtransactions inspired by the magnificent beasts and nightmarish horrors of Wraeclast, there's plenty to discover."
+  },
+  {
+    "id": "poe2-launch-guide",
+    "slug": "poe2-what-you-need-to-know-1-0",
+    "game": "poe2",
+    "type": "announcement",
+    "title": "Path of Exile 2 Fully Releases Soon - What You Need to Know",
+    "publishedAt": "2026-12-11T01:10:28.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687771",
+    "summaryPt": "Guia de lançamento da 1.0 com horário de lançamento, detalhes da campanha de registro, Twitch Drops e como enviar feedback. Path of Exile 2 virou free-to-play em 11 de dezembro.",
+    "summaryEn": "1.0 launch guide with release times, details of the registration campaign, Twitch Drops and how to send feedback. Path of Exile 2 went free-to-play on December 11.",
+    "highlightsPt": [
+      "Lançamento em 11 de dezembro às 11h (PST).",
+      "Duas semanas de Twitch Drops: Caged Hatchling Back Attachment e Bell Shrine Portal Effect.",
+      "Códigos da campanha de registro serão enviados por e-mail.",
+      "Bugs e feedback podem ser enviados pelo fórum oficial."
+    ],
+    "highlightsEn": [
+      "Launch on December 11 at 11 a.m. PST.",
+      "Two weeks of Twitch Drops: Caged Hatchling Back Attachment and Bell Shrine Portal Effect.",
+      "Registration campaign codes will be sent by email.",
+      "Bugs and feedback can be sent through the official forum."
+    ],
+    "originalExcerpt": "The time has come! Path of Exile 2 is finally leaving Early Access and launching as a free-to-play game tomorrow! We can't wait to share this journey with all of you. Here's everything you need to know about the launch."
+  },
+  {
+    "id": "poe2-challenge-rewards",
+    "slug": "poe2-challenge-rewards-conquerors",
+    "game": "poe2",
+    "type": "event",
+    "title": "Path of Exile 2: Conquerors of Wraeclast Challenge Rewards",
+    "publishedAt": "2026-12-10T21:51:09.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687695",
+    "summaryPt": "A liga Conquerors of Wraeclast traz oito desafios com recompensas cosméticas exclusivas, incluindo o Lordsworn Armour Set e um totem decorativo que registra seu progresso.",
+    "summaryEn": "The Conquerors of Wraeclast league brings eight challenges with exclusive cosmetic rewards, including the Lordsworn Armour Set and a decorative totem that tracks your progress.",
+    "highlightsPt": [
+      "Oito desafios na liga Conquerors of Wraeclast.",
+      "Peças do Lordsworn Armour Set ao completar 2, 4, 6 e 8 desafios.",
+      "Totem de Conquerors of Wraeclast por desafio concluído, exibido no seu hideout.",
+      "Recompensas puramente cosméticas, sem impacto em poder ou progressão."
+    ],
+    "highlightsEn": [
+      "Eight challenges in the Conquerors of Wraeclast league.",
+      "Pieces of the Lordsworn Armour Set for completing 2, 4, 6 and 8 challenges.",
+      "A Conquerors of Wraeclast totem for each completed challenge, displayed in your hideout.",
+      "Purely cosmetic rewards with no impact on power or progression."
+    ],
+    "originalExcerpt": "With the launch of Path of Exile 2's Conquerors of Wraeclast league, you'll be able to earn exclusive cosmetic rewards by completing a set of eight league challenges. Put your skills to the test by taking on formidable encounters, mastering various endgame systems, and exploring everything Conquerors of Wraeclast has to offer."
+  },
+  {
+    "id": "poe2-item-names-english",
+    "slug": "poe2-item-names-english",
+    "game": "poe2",
+    "type": "announcement",
+    "title": "Path of Exile 2: Item Names in English for International Clients",
+    "publishedAt": "2026-12-10T04:20:21.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687119",
+    "summaryPt": "A 1.0 adiciona a opção de exibir nomes de itens e termos do jogo em inglês mesmo com o jogo em outro idioma, facilitando seguir guias e conversar com a comunidade.",
+    "summaryEn": "1.0 adds the option to display item names and game terms in English even when the game is set to another language, making it easier to follow guides and talk with the community.",
+    "highlightsPt": [
+      "Disponível nas configurações do jogo a partir da 1.0.",
+      "Nomes de itens e terminologia em inglês, mantendo o resto do jogo no idioma escolhido.",
+      "Facilita consultar builds, trocar itens e discutir estratégias com a comunidade global."
+    ],
+    "highlightsEn": [
+      "Available in the game settings starting with 1.0.",
+      "Item names and terminology in English while the rest of the game stays in your chosen language.",
+      "Makes it easier to check builds, trade items and discuss strategies with the global community."
+    ],
+    "originalExcerpt": "One of the most frequent requests we've received from our international community is the ability to view item names in English while playing Path of Exile 2 in another language. With the Full Release, we're introducing an option to display item names and other in-game terminology in English while keeping the rest of the game in your preferred language."
+  }
+]

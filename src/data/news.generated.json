@@ -1,5 +1,17 @@
 [
   {
+    "id": "gen-poe2-1-0-loading-screens",
+    "slug": "1-0-loading-screens",
+    "game": "poe2",
+    "type": "announcement",
+    "title": "1.0 Loading Screens",
+    "publishedAt": "2026-12-17T23:00:09.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/295712334915043788",
+    "originalExcerpt": "Path of Exile 2's loading screens feature artwork created and directed by the fantastic and talented artists on our team. We've gathered a collection of new high-resolution loading screen artwork from Acts One through Six for you to use as desktop wallpapers. And there’s more where that came from! These wallpapers are available in three resolutions: 1920x1080, 2560x1040, and 3840x2160, all of which you can download…",
+    "image": "https://clan.fastly.steamstatic.com/images/44770983/be7c3799bb59d7ebbe7987a0e8f57e9b05577dce.jpg"
+  },
+  {
     "id": "gen-poe2-path-of-exile-2-full-release-what-we-are-working-on",
     "slug": "path-of-exile-2-full-release-what-we-are-working-on",
     "game": "poe2",
@@ -117,18 +129,6 @@
     "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687687",
     "originalExcerpt": "Acquire the new Saviour Avatar on Discord Quest, just by playing Path of Exile 2 for 15 minutes! Embody the Twilight Order with this ornate Avatar, with radiant flames culminating in a brilliant celestial glow. Participation Times Dec 11, 2026, 11AM PST Dec 25, 2026, 5PM PST How do I participate? For PC: Once the quest launches on December 11 PST, accept it in the Discord client here . Play Path of Exile 2 for 15…",
     "image": "https://clan.fastly.steamstatic.com/images/44770983/f751025835c470c34bbb54649244d099f4a560f1.jpg"
-  },
-  {
-    "id": "gen-poe2-path-of-exile-2-item-names-in-english-for-international-clients",
-    "slug": "path-of-exile-2-item-names-in-english-for-international-clients",
-    "game": "poe2",
-    "type": "announcement",
-    "title": "Path of Exile 2: Item Names in English for International Clients",
-    "publishedAt": "2026-12-10T04:20:21.000Z",
-    "source": "poe2-steam",
-    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687119",
-    "originalExcerpt": "One of the most frequent requests we've received from our international community is the ability to view item names in English while playing Path of Exile 2 in another language. With the Full Release, we're introducing an option to display item names and other in-game terminology in English while keeping the rest of the game in your preferred language. Whether you're looking up information or discussing items with…",
-    "image": "https://clan.fastly.steamstatic.com/images/44770983/95055051f407102341e0b13b2c45a186c1056e89.jpg"
   },
   {
     "id": "gen-poe1-4021553",

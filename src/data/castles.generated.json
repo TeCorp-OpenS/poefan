@@ -2,8 +2,8 @@
   "meta": {
     "league": "Conquerors of Wraeclast",
     "source": "https://web.poecdn.com/api/endgame-castles/Conquerors%20of%20Wraeclast",
-    "lastUpdate": "2026-12-18T02:56:25.000Z",
-    "fetchedAt": "2026-12-18T03:00:55.099Z",
+    "lastUpdate": "2026-12-18T03:01:42.000Z",
+    "fetchedAt": "2026-12-18T03:03:04.750Z",
     "count": 99
   },
   "castles": [
@@ -14,7 +14,7 @@
       "captured": "2026-12-14T12:56:54.000Z",
       "faction": "Ezomyte",
       "account": "Dakarien#2335",
-      "relativeStrength": 0.796408,
+      "relativeStrength": 0.796755,
       "commanders": 37,
       "adjacent": [
         34,
@@ -31,7 +31,7 @@
       "captured": "2026-12-15T01:01:22.000Z",
       "faction": "Maraketh",
       "account": "My_secret_friend#2885",
-      "relativeStrength": 0.515086,
+      "relativeStrength": 0.515923,
       "commanders": 9,
       "adjacent": [
         50,
@@ -46,7 +46,7 @@
       "captured": "2026-12-17T04:59:18.000Z",
       "faction": "Maraketh",
       "account": "CaptainLance9#7822",
-      "relativeStrength": 0.498397,
+      "relativeStrength": 0.497076,
       "commanders": 28,
       "adjacent": [
         9,
@@ -64,7 +64,7 @@
       "captured": "2026-12-16T12:39:34.000Z",
       "faction": "Karui",
       "account": "Dsfarblarwaggle#7862",
-      "relativeStrength": 0.510644,
+      "relativeStrength": 0.510204,
       "commanders": 5,
       "adjacent": [
         23,
@@ -100,7 +100,7 @@
       "captured": "2026-12-16T16:29:43.000Z",
       "faction": "Maraketh",
       "account": "夜煮雨#5206",
-      "relativeStrength": 0.91234,
+      "relativeStrength": 0.912825,
       "commanders": 1,
       "adjacent": [
         38,
@@ -119,7 +119,7 @@
       "captured": "2026-12-15T07:39:14.000Z",
       "faction": "Ezomyte",
       "account": "1477765249#2749",
-      "relativeStrength": 0.367488,
+      "relativeStrength": 0.367268,
       "commanders": 6,
       "adjacent": [
         12,
@@ -136,8 +136,8 @@
       "captured": "2026-12-17T22:52:06.000Z",
       "faction": "Karui",
       "account": "Sentux#2960",
-      "relativeStrength": 0.898168,
-      "commanders": 16,
+      "relativeStrength": 0.895966,
+      "commanders": 17,
       "adjacent": [
         4,
         8,
@@ -154,7 +154,7 @@
       "faction": "Ezomyte",
       "account": "BigPapy#3502",
       "relativeStrength": 1,
-      "commanders": 765,
+      "commanders": 768,
       "adjacent": [
         7,
         18
@@ -168,8 +168,8 @@
       "captured": "2026-12-17T20:20:28.000Z",
       "faction": "Maraketh",
       "account": "Chorzo#3240",
-      "relativeStrength": 0.966994,
-      "commanders": 23,
+      "relativeStrength": 0.966554,
+      "commanders": 24,
       "adjacent": [
         2,
         10,
@@ -184,7 +184,7 @@
       "captured": "2026-12-17T14:31:15.000Z",
       "faction": "Maraketh",
       "account": "Roma#0250",
-      "relativeStrength": 0.712056,
+      "relativeStrength": 0.710735,
       "commanders": 114,
       "adjacent": [
         4,
@@ -217,7 +217,7 @@
       "captured": "2026-12-15T05:42:51.000Z",
       "faction": "Ezomyte",
       "account": "DongQuong#5114",
-      "relativeStrength": 0.337644,
+      "relativeStrength": 0.337292,
       "commanders": 3,
       "adjacent": [
         6,
@@ -233,7 +233,7 @@
       "captured": "2026-12-17T18:55:25.000Z",
       "faction": "Maraketh",
       "account": "Grimdurin#1652",
-      "relativeStrength": 0.719441,
+      "relativeStrength": 0.716359,
       "commanders": 1,
       "adjacent": [
         22,
@@ -280,7 +280,7 @@
       "captured": "2026-12-15T12:39:43.000Z",
       "faction": "Maraketh",
       "account": "mode_core#7253",
-      "relativeStrength": 0.946198,
+      "relativeStrength": 0.946683,
       "commanders": 1,
       "adjacent": [
         32,
@@ -311,7 +311,7 @@
       "faction": "Ezomyte",
       "account": "顾锦#3983",
       "relativeStrength": 1,
-      "commanders": 7974,
+      "commanders": 7978,
       "adjacent": [
         8
       ],
@@ -324,7 +324,7 @@
       "captured": "2026-12-15T00:09:49.000Z",
       "faction": "Ezomyte",
       "account": "xdwnl#7620",
-      "relativeStrength": 0.593067,
+      "relativeStrength": 0.591922,
       "commanders": 9,
       "adjacent": [
         45,
@@ -339,7 +339,7 @@
       "captured": "2026-12-15T04:11:55.000Z",
       "faction": "Ezomyte",
       "account": "dh4385826#5373",
-      "relativeStrength": 0.65074,
+      "relativeStrength": 0.649419,
       "commanders": 3,
       "adjacent": [
         39,
@@ -356,8 +356,8 @@
       "captured": "2026-12-14T05:40:58.000Z",
       "faction": "Ezomyte",
       "account": "키안세르#5047",
-      "relativeStrength": 0.783647,
-      "commanders": 43,
+      "relativeStrength": 0.784227,
+      "commanders": 42,
       "adjacent": [
         34,
         56,
@@ -372,7 +372,7 @@
       "captured": "2026-12-17T05:46:47.000Z",
       "faction": "Ezomyte",
       "account": "Verdaine#4012",
-      "relativeStrength": 0.167471,
+      "relativeStrength": 0.163508,
       "commanders": 17,
       "adjacent": [
         2,
@@ -390,7 +390,7 @@
       "captured": "2026-12-16T04:34:34.000Z",
       "faction": "Karui",
       "account": "qq476660737#0667",
-      "relativeStrength": 0.225703,
+      "relativeStrength": 0.224383,
       "commanders": 13,
       "adjacent": [
         3,
@@ -408,7 +408,7 @@
       "captured": "2026-12-17T18:03:47.000Z",
       "faction": "Karui",
       "account": "lazykilla123#5042",
-      "relativeStrength": 0.689326,
+      "relativeStrength": 0.686244,
       "commanders": 1,
       "adjacent": [
         13,
@@ -427,7 +427,7 @@
       "captured": "2026-12-14T22:40:47.000Z",
       "faction": "Maraketh",
       "account": "My_secret_friend#2885",
-      "relativeStrength": 0.758362,
+      "relativeStrength": 0.757922,
       "commanders": 2,
       "adjacent": [
         33,
@@ -445,7 +445,7 @@
       "captured": "2026-12-14T07:28:21.000Z",
       "faction": "Ezomyte",
       "account": "c74526#2712",
-      "relativeStrength": 0.927587,
+      "relativeStrength": 0.926265,
       "commanders": 49,
       "adjacent": [
         2,
@@ -480,7 +480,7 @@
       "captured": "2026-12-16T09:25:54.000Z",
       "faction": "Karui",
       "account": "Dsfarblarwaggle#7862",
-      "relativeStrength": 0.0149066,
+      "relativeStrength": 0.0135857,
       "commanders": 2,
       "adjacent": [
         3,
@@ -498,7 +498,7 @@
       "captured": "2026-12-17T17:13:22.000Z",
       "faction": "Ezomyte",
       "account": "T0m#2936",
-      "relativeStrength": 0.854197,
+      "relativeStrength": 0.852876,
       "commanders": 0,
       "adjacent": [
         41,
@@ -515,7 +515,7 @@
       "faction": "Karui",
       "account": "SensaçãoDeDesespero#4682",
       "relativeStrength": 1,
-      "commanders": 181,
+      "commanders": 180,
       "adjacent": [
         57,
         59,
@@ -532,8 +532,8 @@
       "captured": "2026-12-17T15:51:05.000Z",
       "faction": "Maraketh",
       "account": "夜煮雨#5206",
-      "relativeStrength": 0.746006,
-      "commanders": 18,
+      "relativeStrength": 0.743804,
+      "commanders": 17,
       "adjacent": [
         4,
         42,
@@ -548,7 +548,7 @@
       "captured": "2026-12-16T05:29:21.000Z",
       "faction": "Maraketh",
       "account": "Irony#5139",
-      "relativeStrength": 0.952941,
+      "relativeStrength": 0.953425,
       "commanders": 1,
       "adjacent": [
         16,
@@ -581,7 +581,7 @@
       "faction": "Karui",
       "account": "yangz1#5992",
       "relativeStrength": 0,
-      "commanders": 19,
+      "commanders": 20,
       "adjacent": [
         0,
         21
@@ -613,7 +613,7 @@
       "captured": "2026-12-15T23:01:05.000Z",
       "faction": "Maraketh",
       "account": "Lyrthos#5594",
-      "relativeStrength": 0.599307,
+      "relativeStrength": 0.598866,
       "commanders": 4,
       "adjacent": [
         76,
@@ -628,7 +628,7 @@
       "captured": "2026-12-14T16:59:08.000Z",
       "faction": "Maraketh",
       "account": "TsariBog#4792",
-      "relativeStrength": 0.607341,
+      "relativeStrength": 0.606019,
       "commanders": 8,
       "adjacent": [
         44,
@@ -644,7 +644,7 @@
       "captured": "2026-12-14T09:57:40.000Z",
       "faction": "Maraketh",
       "account": "Lyrthos#5594",
-      "relativeStrength": 0.571578,
+      "relativeStrength": 0.572107,
       "commanders": 2,
       "adjacent": [
         5,
@@ -662,7 +662,7 @@
       "captured": "2026-12-16T03:11:42.000Z",
       "faction": "Ezomyte",
       "account": "wy522019458#3135",
-      "relativeStrength": 0.653468,
+      "relativeStrength": 0.652147,
       "commanders": 2,
       "adjacent": [
         20,
@@ -679,7 +679,7 @@
       "captured": "2026-12-15T15:59:57.000Z",
       "faction": "Maraketh",
       "account": "fhtrhrf#2142",
-      "relativeStrength": 0.264028,
+      "relativeStrength": 0.261827,
       "commanders": 1,
       "adjacent": [
         6,
@@ -712,7 +712,7 @@
       "captured": "2026-12-17T18:11:00.000Z",
       "faction": "Ezomyte",
       "account": "HyperSeek#0951",
-      "relativeStrength": 0.578948,
+      "relativeStrength": 0.574985,
       "commanders": 7,
       "adjacent": [
         4,
@@ -733,7 +733,7 @@
       "faction": "Ezomyte",
       "account": "키안세르#5047",
       "relativeStrength": 1,
-      "commanders": 97,
+      "commanders": 96,
       "adjacent": [
         0,
         48,
@@ -749,7 +749,7 @@
       "captured": "2026-12-18T00:39:02.000Z",
       "faction": "Ezomyte",
       "account": "Kalanarr#7095",
-      "relativeStrength": 0.919866,
+      "relativeStrength": 0.916784,
       "commanders": 0,
       "adjacent": [
         37,
@@ -786,7 +786,7 @@
       "captured": "2026-12-15T05:09:26.000Z",
       "faction": "Maraketh",
       "account": "Lundburgerr#2638",
-      "relativeStrength": 0.252857,
+      "relativeStrength": 0.250656,
       "commanders": 4,
       "adjacent": [
         24,
@@ -802,7 +802,7 @@
       "captured": "2026-12-16T15:18:55.000Z",
       "faction": "Ezomyte",
       "account": "qw101023#9234",
-      "relativeStrength": 0.824182,
+      "relativeStrength": 0.823742,
       "commanders": 1,
       "adjacent": [
         40,
@@ -817,7 +817,7 @@
       "captured": "2026-12-14T01:58:37.000Z",
       "faction": "Ezomyte",
       "account": "ZHANGYE#7735",
-      "relativeStrength": 0.99944,
+      "relativeStrength": 0.99917,
       "commanders": 235,
       "adjacent": [
         43,
@@ -834,7 +834,7 @@
       "captured": "2026-12-14T20:13:50.000Z",
       "faction": "Maraketh",
       "account": "TT515842056#1727",
-      "relativeStrength": 0.737801,
+      "relativeStrength": 0.73648,
       "commanders": 2,
       "adjacent": [
         25,
@@ -871,7 +871,7 @@
       "captured": "2026-12-17T14:55:25.000Z",
       "faction": "Maraketh",
       "account": "arcn#2201",
-      "relativeStrength": 0.364842,
+      "relativeStrength": 0.359998,
       "commanders": 3,
       "adjacent": [
         19,
@@ -910,7 +910,7 @@
       "captured": "2026-12-17T20:52:56.000Z",
       "faction": "Ezomyte",
       "account": "Kadnay#2262",
-      "relativeStrength": 0.848497,
+      "relativeStrength": 0.846295,
       "commanders": 1,
       "adjacent": [
         24,
@@ -927,7 +927,7 @@
       "captured": "2026-12-15T03:20:07.000Z",
       "faction": "Ezomyte",
       "account": "dh4385826#5373",
-      "relativeStrength": 0.649882,
+      "relativeStrength": 0.648561,
       "commanders": 1,
       "adjacent": [
         20,
@@ -976,7 +976,7 @@
       "captured": "2026-12-17T11:30:54.000Z",
       "faction": "Karui",
       "account": "ChipperW#6121",
-      "relativeStrength": 0.61422,
+      "relativeStrength": 0.612018,
       "commanders": 11,
       "adjacent": [
         30,
@@ -994,7 +994,7 @@
       "captured": "2026-12-17T18:26:43.000Z",
       "faction": "Karui",
       "account": "Dsfarblarwaggle#7862",
-      "relativeStrength": 0.78755,
+      "relativeStrength": 0.785348,
       "commanders": 0,
       "adjacent": [
         3,
@@ -1012,7 +1012,7 @@
       "captured": "2026-12-13T12:44:28.000Z",
       "faction": "Karui",
       "account": "SensaçãoDeDesespero#4682",
-      "relativeStrength": 0.0297062,
+      "relativeStrength": 0.0300585,
       "commanders": 28,
       "adjacent": [
         30,
@@ -1031,7 +1031,7 @@
       "captured": "2026-12-14T04:21:13.000Z",
       "faction": "Ezomyte",
       "account": "haohao#2227",
-      "relativeStrength": 0.888645,
+      "relativeStrength": 0.888689,
       "commanders": 22,
       "adjacent": [
         21,
@@ -1063,8 +1063,8 @@
       "captured": "2026-12-14T21:44:41.000Z",
       "faction": "Karui",
       "account": "ChipperW#6121",
-      "relativeStrength": 0.613962,
-      "commanders": 210,
+      "relativeStrength": 0.613522,
+      "commanders": 211,
       "adjacent": [
         30,
         59,
@@ -1082,7 +1082,7 @@
       "captured": "2026-12-13T22:34:15.000Z",
       "faction": "Karui",
       "account": "SensaçãoDeDesespero#4682",
-      "relativeStrength": 0.0122901,
+      "relativeStrength": 0.0122021,
       "commanders": 18,
       "adjacent": [
         23,
@@ -1102,7 +1102,7 @@
       "captured": "2026-12-17T22:20:44.000Z",
       "faction": "Ezomyte",
       "account": "xuxaxo#4099",
-      "relativeStrength": 0.839198,
+      "relativeStrength": 0.836116,
       "commanders": 10,
       "adjacent": [
         57,
@@ -1138,8 +1138,8 @@
       "captured": "2026-12-14T06:43:06.000Z",
       "faction": "Ezomyte",
       "account": "gdj1994#4083",
-      "relativeStrength": 0.350385,
-      "commanders": 21,
+      "relativeStrength": 0.349434,
+      "commanders": 22,
       "adjacent": [
         23,
         58,
@@ -1154,7 +1154,7 @@
       "captured": "2026-12-17T04:18:05.000Z",
       "faction": "Maraketh",
       "account": "夜煮雨#5206",
-      "relativeStrength": 0.760222,
+      "relativeStrength": 0.759782,
       "commanders": 5,
       "adjacent": [
         2,
@@ -1191,7 +1191,7 @@
       "captured": "2026-12-14T23:28:13.000Z",
       "faction": "Ezomyte",
       "account": "visionpepela#5207",
-      "relativeStrength": 0.671572,
+      "relativeStrength": 0.672233,
       "commanders": 5,
       "adjacent": [
         44
@@ -1205,7 +1205,7 @@
       "captured": "2026-12-17T07:06:36.000Z",
       "faction": "Ezomyte",
       "account": "propercent1#1322",
-      "relativeStrength": 0.504676,
+      "relativeStrength": 0.502519,
       "commanders": 5,
       "adjacent": [
         28,
@@ -1223,7 +1223,7 @@
       "captured": "2026-12-15T17:11:19.000Z",
       "faction": "Maraketh",
       "account": "TT515842056#1727",
-      "relativeStrength": 0.73256,
+      "relativeStrength": 0.731239,
       "commanders": 0,
       "adjacent": [
         25,
@@ -1255,7 +1255,7 @@
       "captured": "2026-12-14T17:19:25.000Z",
       "faction": "Ezomyte",
       "account": "sụnginvoo#4627",
-      "relativeStrength": 0.981513,
+      "relativeStrength": 0.982614,
       "commanders": 15,
       "adjacent": [
         6,
@@ -1287,8 +1287,8 @@
       "captured": "2026-12-17T18:51:50.000Z",
       "faction": "Maraketh",
       "account": "Ghazzy#0404",
-      "relativeStrength": 0.959606,
-      "commanders": 231,
+      "relativeStrength": 0.959166,
+      "commanders": 232,
       "adjacent": [
         10,
         48
@@ -1302,7 +1302,7 @@
       "captured": "2026-12-16T16:00:22.000Z",
       "faction": "Maraketh",
       "account": "夜煮雨#5206",
-      "relativeStrength": 0.314605,
+      "relativeStrength": 0.313284,
       "commanders": 0,
       "adjacent": [
         5,
@@ -1337,7 +1337,7 @@
       "captured": "2026-12-17T17:30:01.000Z",
       "faction": "Karui",
       "account": "Basedepartment#2814",
-      "relativeStrength": 0.575203,
+      "relativeStrength": 0.57124,
       "commanders": 1,
       "adjacent": [
         20,
@@ -1370,7 +1370,7 @@
       "captured": "2026-12-14T10:30:03.000Z",
       "faction": "Maraketh",
       "account": "My_secret_friend#2885",
-      "relativeStrength": 0.951233,
+      "relativeStrength": 0.951761,
       "commanders": 2,
       "adjacent": [
         16,
@@ -1387,7 +1387,7 @@
       "captured": "2026-12-16T11:03:06.000Z",
       "faction": "Maraketh",
       "account": "Lyrthos#5594",
-      "relativeStrength": 0.73518,
+      "relativeStrength": 0.735708,
       "commanders": 2,
       "adjacent": [
         5,
@@ -1406,7 +1406,7 @@
       "captured": "2026-12-15T02:44:38.000Z",
       "faction": "Ezomyte",
       "account": "ThiccTree#9506",
-      "relativeStrength": 0.670344,
+      "relativeStrength": 0.669243,
       "commanders": 7,
       "adjacent": [
         35,
@@ -1426,7 +1426,7 @@
       "captured": "2026-12-17T00:57:35.000Z",
       "faction": "Ezomyte",
       "account": "rrafaa#5558",
-      "relativeStrength": 0.707404,
+      "relativeStrength": 0.706964,
       "commanders": 3,
       "adjacent": [
         29,
@@ -1441,7 +1441,7 @@
       "captured": "2026-12-17T07:38:42.000Z",
       "faction": "Maraketh",
       "account": "Lyrthos#5594",
-      "relativeStrength": 0.710494,
+      "relativeStrength": 0.709172,
       "commanders": 2,
       "adjacent": [
         2,
@@ -1461,7 +1461,7 @@
       "captured": "2026-12-17T14:31:45.000Z",
       "faction": "Karui",
       "account": "유미엘#2065",
-      "relativeStrength": 0.565655,
+      "relativeStrength": 0.562573,
       "commanders": 2,
       "adjacent": [
         25,
@@ -1496,7 +1496,7 @@
       "captured": "2026-12-16T00:09:04.000Z",
       "faction": "Ezomyte",
       "account": "MierenEronaile#4239",
-      "relativeStrength": 0.407523,
+      "relativeStrength": 0.406246,
       "commanders": 5,
       "adjacent": [
         35,
@@ -1515,7 +1515,7 @@
       "captured": "2026-12-17T05:17:49.000Z",
       "faction": "Ezomyte",
       "account": "QueenNeferpitou#4028",
-      "relativeStrength": 0.893003,
+      "relativeStrength": 0.892606,
       "commanders": 2,
       "adjacent": [
         6,
@@ -1531,8 +1531,8 @@
       "captured": "2026-12-17T04:16:05.000Z",
       "faction": "Maraketh",
       "account": "zapsurbar#4994",
-      "relativeStrength": 0.659832,
-      "commanders": 14,
+      "relativeStrength": 0.658511,
+      "commanders": 15,
       "adjacent": [
         3,
         23
@@ -1546,7 +1546,7 @@
       "captured": "2026-12-17T17:40:55.000Z",
       "faction": "Maraketh",
       "account": "sd7539512011#4217",
-      "relativeStrength": 0.953694,
+      "relativeStrength": 0.953254,
       "commanders": 1,
       "adjacent": [
         1,
@@ -1563,7 +1563,7 @@
       "faction": "Maraketh",
       "account": "postyour#4429",
       "relativeStrength": 1,
-      "commanders": 1966,
+      "commanders": 1968,
       "adjacent": [
         62,
         98
@@ -1577,7 +1577,7 @@
       "captured": "2026-12-17T15:34:22.000Z",
       "faction": "Ezomyte",
       "account": "mekinaztw#5493",
-      "relativeStrength": 0.765364,
+      "relativeStrength": 0.763162,
       "commanders": 33,
       "adjacent": [
         4,
@@ -1594,7 +1594,7 @@
       "captured": "2026-12-15T19:55:06.000Z",
       "faction": "Ezomyte",
       "account": "DongQuong#5114",
-      "relativeStrength": 0.506437,
+      "relativeStrength": 0.50604,
       "commanders": 2,
       "adjacent": [
         39,
@@ -1611,7 +1611,7 @@
       "captured": "2026-12-14T00:10:29.000Z",
       "faction": "Karui",
       "account": "SensaçãoDeDesespero#4682",
-      "relativeStrength": 0.00603585,
+      "relativeStrength": 0.00585974,
       "commanders": 16,
       "adjacent": [
         23,
@@ -1665,8 +1665,8 @@
       "captured": "2026-12-13T14:47:52.000Z",
       "faction": "Karui",
       "account": "a1483629402#2774",
-      "relativeStrength": 0.204245,
-      "commanders": 54,
+      "relativeStrength": 0.203804,
+      "commanders": 55,
       "adjacent": [
         62,
         63,
@@ -1683,7 +1683,7 @@
       "faction": "Karui",
       "account": "Agresssorpross#6715",
       "relativeStrength": 1,
-      "commanders": 180,
+      "commanders": 179,
       "adjacent": [
         29,
         41

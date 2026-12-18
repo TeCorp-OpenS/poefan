@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { HashRouter, Route, Routes, useNavigate } from 'react-router-dom';
 import { Layout, ScrollToTop } from './components/Layout';
 import { Home } from './pages/Home';
@@ -9,6 +9,19 @@ import { Builds } from './pages/Builds';
 import { About } from './pages/About';
 import { NotFound } from './pages/NotFound';
 import { LanguageProvider, useI18n } from './i18n';
+
+/** O Atlas carrega sob demanda: mantém a home leve e só baixa o mapa quando necessário. */
+const CastleAtlas = lazy(() =>
+  import('./pages/CastleAtlas').then((module) => ({ default: module.CastleAtlas })),
+);
+
+function AtlasRoute() {
+  return (
+    <Suspense fallback={<div className="container atlas-loading" aria-busy="true" />}>
+      <CastleAtlas />
+    </Suspense>
+  );
+}
 
 /** Compatibilidade: `#/minigame` (e `#/en/minigame`) leva à home já na arena. */
 function MinigameRedirect() {
@@ -33,6 +46,7 @@ export default function App() {
             <Route path="patch-notes" element={<PatchNotes />} />
             <Route path="patch-notes/:slug" element={<PatchNoteDetail />} />
             <Route path="dicas" element={<Tips />} />
+            <Route path="atlas" element={<AtlasRoute />} />
             <Route path="builds" element={<Builds />} />
             <Route path="sobre" element={<About />} />
 
@@ -43,6 +57,7 @@ export default function App() {
               <Route path="patch-notes" element={<PatchNotes />} />
               <Route path="patch-notes/:slug" element={<PatchNoteDetail />} />
               <Route path="tips" element={<Tips />} />
+              <Route path="atlas" element={<AtlasRoute />} />
               <Route path="builds" element={<Builds />} />
               <Route path="about" element={<About />} />
               <Route path="*" element={<NotFound />} />

@@ -10,6 +10,7 @@ import { MESSAGES, type Messages } from './messages';
  */
 const PT_TO_EN_ROUTES: Array<[string, string]> = [
   ['/dicas', '/en/tips'],
+  ['/atlas', '/en/atlas'],
   ['/sobre', '/en/about'],
   ['/builds', '/en/builds'],
   ['/patch-notes', '/en/patch-notes'],

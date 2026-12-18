@@ -16,6 +16,7 @@ const pt = {
       home: 'Início',
       patchNotes: 'Patch notes',
       tips: 'Dicas',
+      atlas: 'Atlas',
       builds: 'Builds',
       about: 'Sobre',
     },
@@ -36,6 +37,10 @@ const pt = {
       { label: 'Patch notes de PoE 1', url: 'https://www.pathofexile.com/forum/view-forum/1050' },
       { label: 'Patch notes de PoE 2', url: 'https://pathofexile2.com/community/patch-notes' },
       { label: 'Steam News — Path of Exile 2', url: 'https://store.steampowered.com/news/app/2694490' },
+      {
+        label: 'API de castelos — Conquerors of Wraeclast',
+        url: 'https://pathofexile2.com/news/13210',
+      },
     ],
     footerAboutLink: 'Fontes, privacidade e como atualizar',
     footerCopyright:
@@ -55,6 +60,7 @@ const en: typeof pt = {
       home: 'Home',
       patchNotes: 'Patch notes',
       tips: 'Tips',
+      atlas: 'Atlas',
       builds: 'Builds',
       about: 'About',
     },
@@ -75,6 +81,10 @@ const en: typeof pt = {
       { label: 'PoE 1 patch notes', url: 'https://www.pathofexile.com/forum/view-forum/1050' },
       { label: 'PoE 2 patch notes', url: 'https://pathofexile2.com/community/patch-notes' },
       { label: 'Steam News — Path of Exile 2', url: 'https://store.steampowered.com/news/app/2694490' },
+      {
+        label: 'Castle API — Conquerors of Wraeclast',
+        url: 'https://pathofexile2.com/news/13210',
+      },
     ],
     footerAboutLink: 'Sources, privacy and how updates work',
     footerCopyright:

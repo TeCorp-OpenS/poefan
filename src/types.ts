@@ -35,6 +35,37 @@ export interface NewsItem {
   featured?: boolean;
 }
 
+export type CastleFlagValue = boolean | number | string;
+
+/** Castelo da guerra de facções de Conquerors of Wraeclast (API oficial da GGG). */
+export interface Castle {
+  index: number;
+  blockX: number;
+  blockY: number;
+  /** ISO 8601 (UTC) da captura mais recente. */
+  captured: string;
+  faction: string;
+  account: string;
+  /** Força relativa da guarnição, de 0 a 1. */
+  relativeStrength: number;
+  commanders: number;
+  adjacent: number[];
+  flags: Record<string, CastleFlagValue>;
+}
+
+export interface CastleSnapshotMeta {
+  league: string;
+  source: string;
+  lastUpdate: string | null;
+  fetchedAt: string;
+  count: number;
+}
+
+export interface CastleSnapshot {
+  meta: CastleSnapshotMeta;
+  castles: Castle[];
+}
+
 export type TipCategory = 'iniciante' | 'defesa' | 'dano' | 'crafting' | 'economia' | 'endgame';
 
 export interface Tip {

@@ -9,6 +9,7 @@ const NAV_ITEMS = [
   { to: '/', key: 'home', end: true },
   { to: '/patch-notes', key: 'patchNotes', end: false },
   { to: '/dicas', key: 'tips', end: false },
+  { to: '/atlas', key: 'atlas', end: false },
   { to: '/builds', key: 'builds', end: false },
   { to: '/sobre', key: 'about', end: false },
 ] as const;

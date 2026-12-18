@@ -41,6 +41,11 @@ const pt = {
       description: 'Anúncios e novidades oficiais publicados pela GGG na Steam.',
       url: 'https://store.steampowered.com/news/app/2694490',
     },
+    {
+      label: 'API de castelos — Conquerors of Wraeclast',
+      description: 'Estado oficial dos castelos de PoE 2 (API pública da GGG), usado no Atlas Vivo.',
+      url: 'https://pathofexile2.com/news/13210',
+    },
   ],
   dataTitle: 'De onde vêm os dados',
   dataBefore:
@@ -57,8 +62,11 @@ const pt = {
     ' consulta as fontes oficiais e grava os itens normalizados em ',
   updateAfterCode2:
     '. Se uma fonte falhar, os itens anteriores daquela fonte são preservados. O site usa um arquivo de sementes com resumos editoriais em português e inglês e mescla os dois em tempo de execução.',
+  autoText:
+    'No site publicado, dois workflows do GitHub Actions cuidam disso sozinhos: as notícias são sincronizadas a cada 6 horas e o snapshot dos castelos a cada 30 minutos. Quando os dados mudam, o workflow faz commit e dispara o deploy.',
   codeComments: [
     '# atualizar o arquivo de notícias',
+    '# atualizar o snapshot dos castelos',
     '# rodar o site localmente',
     '# gerar a versão de produção',
   ],
@@ -116,6 +124,11 @@ const en: typeof pt = {
       description: 'Official announcements and news published by GGG on Steam.',
       url: 'https://store.steampowered.com/news/app/2694490',
     },
+    {
+      label: 'Castle API — Conquerors of Wraeclast',
+      description: 'Official PoE 2 castle state (GGG public API), used by the Live Atlas.',
+      url: 'https://pathofexile2.com/news/13210',
+    },
   ],
   dataTitle: 'Where the data comes from',
   dataBefore:
@@ -131,7 +144,14 @@ const en: typeof pt = {
   updateAfterCode1: ' command queries the official sources and writes the normalized items to ',
   updateAfterCode2:
     '. If a source fails, previous items from that source are preserved. The site uses a seed file with editorial summaries in Portuguese and English and merges the two at runtime.',
-  codeComments: ['# refresh the news archive', '# run the site locally', '# build for production'],
+  autoText:
+    'On the published site, two GitHub Actions workflows handle this on their own: news is synced every 6 hours and the castle snapshot every 30 minutes. When the data changes, the workflow commits and triggers the deploy.',
+  codeComments: [
+    '# refresh the news archive',
+    '# refresh the castle snapshot',
+    '# run the site locally',
+    '# build for production',
+  ],
   aboutSmall:
     'New items may appear before they receive an editorial summary. When that happens, the card shows the original English excerpt and links to the official text — we prefer being transparent to inventing translations.',
   privacyTitle: 'Independence and privacy',
@@ -230,15 +250,19 @@ export function About() {
                 <code>src/data/news.generated.json</code>
                 {c.updateAfterCode2}
               </p>
+              <p className="about-small">{c.autoText}</p>
               <pre className="code-block">
                 <code>
                   <span>{c.codeComments[0]}</span>
                   {'\n'}npm run sync-news
                   {'\n\n'}
                   <span>{c.codeComments[1]}</span>
-                  {'\n'}npm run dev
+                  {'\n'}npm run sync-castles
                   {'\n\n'}
                   <span>{c.codeComments[2]}</span>
+                  {'\n'}npm run dev
+                  {'\n\n'}
+                  <span>{c.codeComments[3]}</span>
                   {'\n'}npm run build
                 </code>
               </pre>

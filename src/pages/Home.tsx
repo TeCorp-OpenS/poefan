@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import {
   ArrowRight,
   BookOpen,
+  Compass,
   Gamepad2,
   ScrollText,
   Sparkles,
@@ -19,6 +20,14 @@ import {
 } from '../lib/news';
 import { TIPS, getTipOfTheDay } from '../data/tips';
 import { BUILDS } from '../data/builds';
+import {
+  CASTLES,
+  CASTLE_SNAPSHOT,
+  formatRelativeTime,
+  getFactionMeta,
+  getFactionStats,
+  getFrontlineCount,
+} from '../lib/castles';
 import { GameSigil } from '../components/GameSigil';
 import { NewsCard } from '../components/NewsCard';
 import { TipCard } from '../components/TipCard';
@@ -90,6 +99,17 @@ const pt = {
     'O arquivo está aberto. Explore as mudanças da liga, prepare sua próxima build e volte para a arena quando precisar de uma pausa.',
   closingBuild: 'Escolher uma build',
   closingPlay: 'Jogar de novo',
+  atlasEyebrow: 'Atlas vivo • dados oficiais',
+  atlasTitleA: 'A guerra dos castelos, ',
+  atlasTitleGold: 'atualizada sozinha',
+  atlasTitleB: '.',
+  atlasText:
+    'Ezomyte, Maraketh e Karui disputam os castelos de Conquerors of Wraeclast. Veja o mapa interativo, quem controla cada castelo e as leituras recalculadas a cada snapshot.',
+  atlasCta: 'Abrir o Atlas Vivo',
+  atlasUpdated: 'Última mudança no snapshot:',
+  atlasCommanders: 'comandantes',
+  atlasFoot: (castles: number, commanders: string, frontline: number) =>
+    `${castles} castelos • ${commanders} comandantes • ${frontline} na fronteira`,
 };
 
 const en: typeof pt = {
@@ -148,12 +168,23 @@ const en: typeof pt = {
     'The archive is open. Explore the league changes, prepare your next build and come back to the arena whenever you need a break.',
   closingBuild: 'Pick a build',
   closingPlay: 'Play again',
+  atlasEyebrow: 'Live Atlas • official data',
+  atlasTitleA: 'The castle war, ',
+  atlasTitleGold: 'updated by itself',
+  atlasTitleB: '.',
+  atlasText:
+    'Ezomyte, Maraketh and Karui fight over the castles of Conquerors of Wraeclast. Explore the interactive map, see who holds each castle and read the insights recalculated on every snapshot.',
+  atlasCta: 'Open the Live Atlas',
+  atlasUpdated: 'Latest snapshot change:',
+  atlasCommanders: 'commanders',
+  atlasFoot: (castles: number, commanders: string, frontline: number) =>
+    `${castles} castles • ${commanders} commanders • ${frontline} on the frontline`,
 };
 
 export function Home() {
   const location = useLocation();
   const handledScrollState = useRef(false);
-  const { lang } = useI18n();
+  const { lang, formatNumber } = useI18n();
   const c = lang === 'en' ? en : pt;
   usePageTitle(c.metaTitle);
 
@@ -177,6 +208,11 @@ export function Home() {
   const tipOfDay = getTipOfTheDay();
   const sideTips = TIPS.filter((tip) => tip.highlight && tip.id !== tipOfDay.id).slice(0, 2);
   const homeBuilds = BUILDS.filter((build) => HOME_BUILD_IDS.includes(build.id));
+
+  const factionStats = getFactionStats();
+  const totalCommanders = CASTLES.reduce((sum, castle) => sum + castle.commanders, 0);
+  const atlasTime = CASTLE_SNAPSHOT.meta.lastUpdate ?? CASTLE_SNAPSHOT.meta.fetchedAt;
+  const frontlineCount = getFrontlineCount();
 
   return (
     <>
@@ -280,6 +316,62 @@ export function Home() {
             <div className="hero-panel__badge" aria-hidden="true">
               <Sparkles size={15} />
               <span>{c.panelBadge}</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="home-atlas" aria-labelledby="home-atlas-title">
+        <div className="container">
+          <div className="home-atlas__panel panel">
+            <div className="home-atlas__copy">
+              <span className="eyebrow">
+                <span className="live-dot" aria-hidden="true" />
+                {c.atlasEyebrow}
+              </span>
+              <h2 id="home-atlas-title">
+                {c.atlasTitleA}
+                <span className="text-gold">{c.atlasTitleGold}</span>
+                {c.atlasTitleB}
+              </h2>
+              <p>{c.atlasText}</p>
+              <div className="home-atlas__actions">
+                <LocalLink className="btn btn--primary" to="/atlas">
+                  <Compass size={17} aria-hidden="true" />
+                  {c.atlasCta}
+                </LocalLink>
+                <span className="home-atlas__updated">
+                  {c.atlasUpdated} {formatRelativeTime(atlasTime, lang)}
+                </span>
+              </div>
+            </div>
+
+            <div className="home-atlas__board">
+              {factionStats.map((stat) => {
+                const meta = getFactionMeta(stat.faction);
+                return (
+                  <div className="home-atlas__faction" key={stat.faction}>
+                    <div className="home-atlas__faction-head">
+                      <span style={{ color: meta.color }}>{meta.label}</span>
+                      <strong>{formatNumber(stat.castles)}</strong>
+                    </div>
+                    <div className="home-atlas__bar" aria-hidden="true">
+                      <span
+                        style={{
+                          width: `${Math.max(2, Math.round(stat.share * 100))}%`,
+                          backgroundColor: meta.color,
+                        }}
+                      />
+                    </div>
+                    <small>
+                      {formatNumber(stat.commanders)} {c.atlasCommanders}
+                    </small>
+                  </div>
+                );
+              })}
+              <p className="home-atlas__foot">
+                {c.atlasFoot(CASTLES.length, formatNumber(totalCommanders), frontlineCount)}
+              </p>
             </div>
           </div>
         </div>

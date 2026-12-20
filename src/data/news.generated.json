@@ -1,5 +1,17 @@
 [
   {
+    "id": "gen-poe2-exilecon-2026-behind-the-scenes",
+    "slug": "exilecon-2026-behind-the-scenes",
+    "game": "poe2",
+    "type": "announcement",
+    "title": "ExileCon 2026: Behind The Scenes",
+    "publishedAt": "2026-12-20T20:07:38.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/295712334915044530",
+    "originalExcerpt": "While we've shared many of the highlights from the event, there's a whole other side to ExileCon that you may not have seen. From the preparations leading up to the convention to the moments in between, a tremendous amount of work went into bringing ExileCon to life. Today, we're taking you behind the scenes for a glimpse of what went on beyond the show floor, the people who made it all happen, and some memorable…",
+    "image": "https://clan.fastly.steamstatic.com/images/44770983/33af14edcd5fe30ac90bb9aa4cfd39e6a9ea1fe7.jpg"
+  },
+  {
     "id": "gen-poe2-1-0-loading-screens",
     "slug": "1-0-loading-screens",
     "game": "poe2",
@@ -117,18 +129,6 @@
     "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687695",
     "originalExcerpt": "With the launch of Path of Exile 2's Conquerors of Wraeclast league, you'll be able to earn exclusive cosmetic rewards by completing a set of eight league challenges. Put your skills to the test by taking on formidable encounters, mastering various endgame systems, and exploring everything Conquerors of Wraeclast has to offer. Complete these challenges to earn exclusive cosmetics! Take a look at the video below: As…",
     "image": "https://clan.fastly.steamstatic.com/images/44770983/96312857a3255d2718030527803798f93c7c4e6b.jpg"
-  },
-  {
-    "id": "gen-poe2-path-of-exile-2-full-release-discord-quest",
-    "slug": "path-of-exile-2-full-release-discord-quest",
-    "game": "poe2",
-    "type": "event",
-    "title": "Path of Exile 2 Full Release Discord Quest",
-    "publishedAt": "2026-12-10T20:08:29.000Z",
-    "source": "poe2-steam",
-    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687687",
-    "originalExcerpt": "Acquire the new Saviour Avatar on Discord Quest, just by playing Path of Exile 2 for 15 minutes! Embody the Twilight Order with this ornate Avatar, with radiant flames culminating in a brilliant celestial glow. Participation Times Dec 11, 2026, 11AM PST Dec 25, 2026, 5PM PST How do I participate? For PC: Once the quest launches on December 11 PST, accept it in the Discord client here . Play Path of Exile 2 for 15…",
-    "image": "https://clan.fastly.steamstatic.com/images/44770983/f751025835c470c34bbb54649244d099f4a560f1.jpg"
   },
   {
     "id": "gen-poe1-4021553",

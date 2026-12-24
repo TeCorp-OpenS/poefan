@@ -1,5 +1,17 @@
 [
   {
+    "id": "gen-poe2-happy-holidays-get-a-free-conquerors-of-wraeclast-mystery-box",
+    "slug": "happy-holidays-get-a-free-conquerors-of-wraeclast-mystery-box",
+    "game": "poe2",
+    "type": "event",
+    "title": "Happy Holidays! Get a Free Conquerors of Wraeclast Mystery Box",
+    "publishedAt": "2026-12-24T21:10:55.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/295712334915045369",
+    "originalExcerpt": "On behalf of everyone at Grinding Gear Games, we’d like to wish you all a Merry Christmas and happy holidays! To celebrate the festive season, we’re giving away a free Conquerors of Wraeclast Mystery Box! Please note that the Mystery Box might take around 30 minutes to appear on your account. How to redeem To redeem your free Conquerors of Wraeclast Mystery Box all you need to do is to open the in-game shop in Path…",
+    "image": "https://clan.fastly.steamstatic.com/images/44770983/2e8ca76826a3afdcb5cd28a5416c4163923c8624.jpg"
+  },
+  {
     "id": "gen-poe2-seasonal-winter-microtransactions-2026",
     "slug": "seasonal-winter-microtransactions-2026",
     "game": "poe2",
@@ -77,7 +89,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch Notes - 3.30.0f",
-    "publishedAt": "2026-12-13T19:45:25.000Z",
+    "publishedAt": "2026-12-13T22:45:25.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/4027355",
     "version": "3.30.0f"
@@ -119,24 +131,12 @@
     "image": "https://clan.fastly.steamstatic.com/images/44770983/ad9d37d3ccf2b160f55ac0a7ca17033018791598.jpg"
   },
   {
-    "id": "gen-poe2-path-of-exile-2-fully-releases-soon-what-you-need-to-know",
-    "slug": "path-of-exile-2-fully-releases-soon-what-you-need-to-know",
-    "game": "poe2",
-    "type": "announcement",
-    "title": "Path of Exile 2 Fully Releases Soon - What You Need to Know",
-    "publishedAt": "2026-12-11T01:10:28.000Z",
-    "source": "poe2-steam",
-    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687771",
-    "originalExcerpt": "The time has come! Path of Exile 2 is finally leaving Early Access and launching as a free-to-play game tomorrow! We can’t wait to share this journey with all of you. Here’s everything you need to know about the launch. Path of Exile 2 Full Release Timing Path of Exile 2 fully releases on December 11th, at 11 am PST. See our global release map below: Path of Exile 2 Full Release Registration Campaign The Path of…",
-    "image": "https://clan.fastly.steamstatic.com/images/44770983/842b8021bae5500ef58545be7c718199f92de40e.jpg"
-  },
-  {
     "id": "gen-poe1-4021553",
     "slug": "patch-notes-3-30-0e",
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch Notes - 3.30.0e",
-    "publishedAt": "2026-11-30T19:36:35.000Z",
+    "publishedAt": "2026-11-30T22:36:35.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/4021553",
     "version": "3.30.0e"
@@ -147,7 +147,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch Notes - 3.30.0d",
-    "publishedAt": "2026-11-19T21:37:41.000Z",
+    "publishedAt": "2026-11-20T00:37:41.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/4017736",
     "version": "3.30.0d"
@@ -158,7 +158,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch Notes - 3.30.0c",
-    "publishedAt": "2026-11-18T21:37:30.000Z",
+    "publishedAt": "2026-11-19T00:37:30.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/4017178",
     "version": "3.30.0c"
@@ -180,7 +180,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "3.30.0b Hotfix 4",
-    "publishedAt": "2026-11-17T19:24:46.000Z",
+    "publishedAt": "2026-11-17T22:24:46.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/4016570",
     "version": "3.30.0b"
@@ -202,7 +202,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "3.30.0b Hotfix 1 - 3",
-    "publishedAt": "2026-11-16T19:22:43.000Z",
+    "publishedAt": "2026-11-16T22:22:43.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/4016011",
     "version": "3.30.0b"
@@ -213,7 +213,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch Notes - 3.30.0b",
-    "publishedAt": "2026-11-16T19:22:25.000Z",
+    "publishedAt": "2026-11-16T22:22:25.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/4016009",
     "version": "3.30.0b"
@@ -296,6 +296,17 @@
     "originalExcerpt": "Celebrate the launch of Path of Exile 1: Covens of Umbra by watching your favourite Twitch streamers. Throughout launch week, you’ll be able to earn the Umbral Tentacle Slam Rare Finisher Effect just by tuning into your favourite creators. Find out more in this news post! Read More."
   },
   {
+    "id": "gen-poe1-4013916",
+    "slug": "patch-notes-3-30-0",
+    "game": "poe1",
+    "type": "patch-notes",
+    "title": "Content Update 3.30.0 — Path of Exile: Covens of Umbra",
+    "publishedAt": "2026-11-12T02:48:33.000Z",
+    "source": "poe-forum",
+    "url": "https://www.pathofexile.com/forum/view-thread/4013916",
+    "version": "3.30.0"
+  },
+  {
     "id": "gen-poe1-path-of-exile-covens-of-umbra-item-filter-information",
     "slug": "path-of-exile-covens-of-umbra-item-filter-information",
     "game": "poe1",
@@ -305,17 +316,6 @@
     "source": "poe-rss",
     "url": "https://www.pathofexile.com/forum/view-thread/4013923",
     "originalExcerpt": "To help you get ready for the launch of Path of Exile: Covens of Umbra, we’ve prepared all the Item Filter Information you need in this news post. Read More."
-  },
-  {
-    "id": "gen-poe1-4013916",
-    "slug": "patch-notes-3-30-0",
-    "game": "poe1",
-    "type": "patch-notes",
-    "title": "Content Update 3.30.0 — Path of Exile: Covens of Umbra",
-    "publishedAt": "2026-11-11T23:48:33.000Z",
-    "source": "poe-forum",
-    "url": "https://www.pathofexile.com/forum/view-thread/4013916",
-    "version": "3.30.0"
   },
   {
     "id": "gen-poe1-new-and-changed-gems-in-path-of-exile-1-covens-of-umbra",
@@ -411,7 +411,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch Notes - 3.29.3b",
-    "publishedAt": "2026-09-07T21:48:29.000Z",
+    "publishedAt": "2026-09-08T00:48:29.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/4002692",
     "version": "3.29.3b"
@@ -422,7 +422,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch Notes - 3.29.3",
-    "publishedAt": "2026-08-12T23:50:21.000Z",
+    "publishedAt": "2026-08-13T02:50:21.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/3996531",
     "version": "3.29.3"
@@ -433,7 +433,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch Notes - 3.29.2",
-    "publishedAt": "2026-08-05T23:43:59.000Z",
+    "publishedAt": "2026-08-06T02:43:59.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/3994439",
     "version": "3.29.2"
@@ -444,7 +444,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch note - 3.29.0b",
-    "publishedAt": "2026-07-27T22:12:37.000Z",
+    "publishedAt": "2026-07-28T01:12:37.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/3989941",
     "version": "3.29.0b"
@@ -455,7 +455,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Content Update 3.29.0 — Path of Exile: Curse of the Allflame",
-    "publishedAt": "2026-07-17T21:48:32.000Z",
+    "publishedAt": "2026-07-18T00:48:32.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/3985692",
     "version": "3.29.0"
@@ -466,7 +466,7 @@
     "game": "poe1",
     "type": "patch-notes",
     "title": "Patch notes — 3.28.0j",
-    "publishedAt": "2026-06-24T21:01:19.000Z",
+    "publishedAt": "2026-06-25T00:01:19.000Z",
     "source": "poe-forum",
     "url": "https://www.pathofexile.com/forum/view-thread/3974954",
     "version": "3.28.0j"

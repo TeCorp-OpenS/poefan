@@ -1,5 +1,29 @@
 [
   {
+    "id": "gen-poe2-seasonal-winter-microtransactions-2026",
+    "slug": "seasonal-winter-microtransactions-2026",
+    "game": "poe2",
+    "type": "announcement",
+    "title": "Seasonal Winter Microtransactions 2026",
+    "publishedAt": "2026-12-24T01:37:26.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/295712334915045540",
+    "originalExcerpt": "What better way to usher in the holiday season than to deck yourself out in festive gear… or bring along a pet or two? Spread some holiday cheer across Wraeclast with eight winter-themed cosmetics, available in the store for a limited time until 4PM January 13th 2027 PST. Get into the festive spirit with the Snowfrost Weapon Effect, Baby Arctic Wolf Pet, Crimson Winter Hood, Bloodthirsty Reindeer Pet, Crimson Winter…",
+    "image": "https://clan.fastly.steamstatic.com/images/44770983/225d291bebae9a2ab0ce395b5ed4ab7a35c5aeed.jpg"
+  },
+  {
+    "id": "gen-poe2-weapons-of-mass-corruption",
+    "slug": "weapons-of-mass-corruption",
+    "game": "poe2",
+    "type": "announcement",
+    "title": "Weapons of Mass Corruption",
+    "publishedAt": "2026-12-23T23:49:43.000Z",
+    "source": "poe2-steam",
+    "url": "https://store.steampowered.com/news/app/2694490/view/295712334915045536",
+    "originalExcerpt": "Intelligence reports have confirmed that the Karui, in their desperation at losing the war, have turned to other means of victory. Deep underneath one of their fortifications, they are attempting to develop a new type of weapon. A weapon of mass corruption. At 11AM PST on December 26, whoever is in control of this Castle will gain the ability to launch this weapon. Rally your allies, fortify your positions and…",
+    "image": "https://clan.fastly.steamstatic.com/images/44770983/0803f6641bce84d1125ea2212d363618ceb5e91c.jpg"
+  },
+  {
     "id": "gen-poe2-exilecon-2026-behind-the-scenes",
     "slug": "exilecon-2026-behind-the-scenes",
     "game": "poe2",
@@ -105,30 +129,6 @@
     "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687771",
     "originalExcerpt": "The time has come! Path of Exile 2 is finally leaving Early Access and launching as a free-to-play game tomorrow! We can’t wait to share this journey with all of you. Here’s everything you need to know about the launch. Path of Exile 2 Full Release Timing Path of Exile 2 fully releases on December 11th, at 11 am PST. See our global release map below: Path of Exile 2 Full Release Registration Campaign The Path of…",
     "image": "https://clan.fastly.steamstatic.com/images/44770983/842b8021bae5500ef58545be7c718199f92de40e.jpg"
-  },
-  {
-    "id": "gen-poe2-path-of-exile-2-the-fall-of-innocence-1-0-release-cinematic",
-    "slug": "path-of-exile-2-the-fall-of-innocence-1-0-release-cinematic",
-    "game": "poe2",
-    "type": "event",
-    "title": "Path of Exile 2: The Fall of Innocence - 1.0 Release Cinematic",
-    "publishedAt": "2026-12-10T23:05:17.000Z",
-    "source": "poe2-steam",
-    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687754",
-    "originalExcerpt": "The Fall of Innocence has set in motion a chain of events that will forever change the fate of Wraeclast. As darkness spreads across the land, the final chapters of an epic journey await. Discover the conclusion to the campaign, master two new playable classes, pledge your allegiance to one of three rival factions and lay siege to castles across the Atlas.",
-    "image": "https://clan.fastly.steamstatic.com/images/44770983/d6792ca1a0da57e2c1f4f40c591c92d8640c7066.jpg"
-  },
-  {
-    "id": "gen-poe2-path-of-exile-2-conquerors-of-wraeclast-challenge-rewards",
-    "slug": "path-of-exile-2-conquerors-of-wraeclast-challenge-rewards",
-    "game": "poe2",
-    "type": "event",
-    "title": "Path of Exile 2: Conquerors of Wraeclast Challenge Rewards",
-    "publishedAt": "2026-12-10T21:51:09.000Z",
-    "source": "poe2-steam",
-    "url": "https://store.steampowered.com/news/app/2694490/view/561424071056687695",
-    "originalExcerpt": "With the launch of Path of Exile 2's Conquerors of Wraeclast league, you'll be able to earn exclusive cosmetic rewards by completing a set of eight league challenges. Put your skills to the test by taking on formidable encounters, mastering various endgame systems, and exploring everything Conquerors of Wraeclast has to offer. Complete these challenges to earn exclusive cosmetics! Take a look at the video below: As…",
-    "image": "https://clan.fastly.steamstatic.com/images/44770983/96312857a3255d2718030527803798f93c7c4e6b.jpg"
   },
   {
     "id": "gen-poe1-4021553",
